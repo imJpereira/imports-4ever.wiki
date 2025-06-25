@@ -12,3 +12,21 @@ O processo atual de pedidos via WhatsApp é manual, lento e propenso a desistên
 
 > ⤷ Clientes: 
 > > Torcedores e entusiastas do estilo esportivo que buscam facilidade na compra. ✅
+
+## ✅ Funcionalidades do Sistema
+
+| Funcionalidade             | Descrição                                                        | Status         |
+|----------------------------|------------------------------------------------------------------|----------------|
+| **Listar produtos**        | Exibir todos os produtos disponíveis                             | ✅ Concluído   |
+| **Pesquisar produto**      | Buscar produtos por nome, marca ou tipo                          | ✅ Concluído   |
+| **Acessar produto**        | Visualizar os detalhes de um produto                             | ✅ Concluído   |
+| **Adicionar no carrinho**  | Incluir produtos ao carrinho antes de realizar o pedido          | ✅ Concluído   |
+| **Realizar pedido**        | Finalizar a compra dos produtos no carrinho                      | ✅ Concluído   |
+| **Acompanhar pedido**      | Acompanhar status da entrega do pedido                           | ✅ Concluído   |
+| **Fazer login**            | Autenticar usuário                                                | ✅ Concluído   |
+| **Criar conta**            | Cadastro de novo usuário                                          | ✅ Concluído   |
+| **Cadastrar produtos (Admin)** | Criar novos produtos no sistema                            | ✅ Concluído   |
+| **Salvar preço do produto**| Parte do cadastro de produto                                     | ✅ Concluído   |
+| **Salvar descrição**       | Parte do cadastro de produto                                     | ✅ Concluído   |
+| **Salvar título**          | Parte do cadastro de produto                                     | ✅ Concluído   |
+| **Salvar imagem**          | Parte do cadastro de produto                                     | ✅ Concluído   |
