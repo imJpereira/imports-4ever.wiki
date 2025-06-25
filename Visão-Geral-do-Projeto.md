@@ -5,10 +5,10 @@ Proporcionar uma plataforma prática e acessível para a compra de artigos espor
 O processo atual de pedidos via WhatsApp é manual, lento e propenso a desistências. O app automatiza o fluxo, agilizando o atendimento, reduzindo erros e aumentando a satisfação do cliente.
 
 # 🙋‍♀️ Público-Alvo
-> ## ⤷Loja 4EVER Imports: 
+> ⤷ Loja 4EVER Imports: 
 > > Automatiza e agiliza o atendimento, reduzindo trabalho manual. ✅
 
 ***
 
-> ## ⤷Clientes: 
+> ⤷ Clientes: 
 > > Torcedores e entusiastas do estilo esportivo que buscam facilidade na compra. ✅
