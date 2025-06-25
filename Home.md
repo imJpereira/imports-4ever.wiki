@@ -8,3 +8,36 @@
 > * João Pedro Pereira
 > * João Vitor Parizotto Benedetti
 > * Pedro Rodolfo Rien
+
+# 🎯 Objetivo
+Proporcionar uma plataforma prática e acessível para a compra de artigos esportivos, substituindo o processo manual via WhatsApp por um sistema automatizado que conecta clientes diretamente com fornecedores.
+
+# 👨🏼‍💻 Problema que resolve
+O processo atual de pedidos via WhatsApp é manual, lento e propenso a desistências. O app automatiza o fluxo, agilizando o atendimento, reduzindo erros e aumentando a satisfação do cliente.
+
+# 🙋‍♀️ Público-Alvo
+> ⤷ Loja 4EVER Imports: 
+> > Automatiza e agiliza o atendimento, reduzindo trabalho manual. ✅
+
+***
+
+> ⤷ Clientes: 
+> > Torcedores e entusiastas do estilo esportivo que buscam facilidade na compra. ✅
+
+# ✅ Funcionalidades do Sistema
+
+| Funcionalidade             | Descrição                                                        | Status         |
+|----------------------------|------------------------------------------------------------------|----------------|
+| **Listar produtos**        | Exibir todos os produtos disponíveis                             | ✅ Concluído   |
+| **Pesquisar produto**      | Buscar produtos por nome, marca ou tipo                          | ✅ Concluído   |
+| **Acessar produto**        | Visualizar os detalhes de um produto                             | ✅ Concluído   |
+| **Adicionar no carrinho**  | Incluir produtos ao carrinho antes de realizar o pedido          | ✅ Concluído   |
+| **Realizar pedido**        | Finalizar a compra dos produtos no carrinho                      | ✅ Concluído   |
+| **Acompanhar pedido**      | Acompanhar status da entrega do pedido                           | ✅ Concluído   |
+| **Fazer login**            | Autenticar usuário                                                | ✅ Concluído   |
+| **Criar conta**            | Cadastro de novo usuário                                          | ✅ Concluído   |
+| **Cadastrar produtos (Admin)** | Criar novos produtos no sistema                            | ✅ Concluído   |
+| **Salvar preço do produto**| Parte do cadastro de produto                                     | ✅ Concluído   |
+| **Salvar descrição**       | Parte do cadastro de produto                                     | ✅ Concluído   |
+| **Salvar título**          | Parte do cadastro de produto                                     | ✅ Concluído   |
+| **Salvar imagem**          | Parte do cadastro de produto                                     | ✅ Concluído   |
