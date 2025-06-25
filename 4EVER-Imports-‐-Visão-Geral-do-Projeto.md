@@ -13,7 +13,7 @@ O processo atual de pedidos via WhatsApp é manual, lento e propenso a desistên
 > ⤷ Clientes: 
 > > Torcedores e entusiastas do estilo esportivo que buscam facilidade na compra. ✅
 
-## ✅ Funcionalidades do Sistema
+# ✅ Funcionalidades do Sistema
 
 | Funcionalidade             | Descrição                                                        | Status         |
 |----------------------------|------------------------------------------------------------------|----------------|
