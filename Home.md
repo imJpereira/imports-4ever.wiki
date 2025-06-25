@@ -41,3 +41,27 @@ O processo atual de pedidos via WhatsApp é manual, lento e propenso a desistên
 | **Salvar descrição**       | Parte do cadastro de produto                                     | ✅ Concluído   |
 | **Salvar título**          | Parte do cadastro de produto                                     | ✅ Concluído   |
 | **Salvar imagem**          | Parte do cadastro de produto                                     | ✅ Concluído   |
+
+## **Frontend - imports-4ever**
+
+Plataforma mobile Android e iOS
+
+### Tecnologias:
+* ⤷ JavaScript (ES6)
+* ⤷ React Native
+* ⤷ Expo Go
+
+## **Backend - imports-4ever-api**
+
+Microsserviços REST para escalabilidade
+
+### Tecnologias:
+* ⤷ Java
+* ⤷ Spring Boot (Web, DevTools, Actuator, Data JPA, Security)
+* ⤷ Maven
+
+### Banco de Dados: 
+* ⤷ PostgreSQL
+
+### Controle de versão:
+* ⤷ Git e GitHub
