@@ -42,26 +42,44 @@ O processo atual de pedidos via WhatsApp é manual, lento e propenso a desistên
 | **Salvar título**          | Parte do cadastro de produto                                     | ✅ Concluído   |
 | **Salvar imagem**          | Parte do cadastro de produto                                     | ✅ Concluído   |
 
-## **Frontend - imports-4ever**
+# 👀 Frontend - imports-4ever
 
 Plataforma mobile Android e iOS
 
-### Tecnologias:
+### 🌐 Tecnologias:
 * ⤷ JavaScript (ES6)
 * ⤷ React Native
 * ⤷ Expo Go
 
-## **Backend - imports-4ever-api**
+# 🔙 Backend - imports-4ever-api
 
 Microsserviços REST para escalabilidade
 
-### Tecnologias:
+### 🌐 Tecnologias:
 * ⤷ Java
 * ⤷ Spring Boot (Web, DevTools, Actuator, Data JPA, Security)
 * ⤷ Maven
 
-### Banco de Dados: 
+### 🛢 Banco de Dados: 
 * ⤷ PostgreSQL
-
-### Controle de versão:
+* ⤷ Configure a conexão com o banco de dados PostgreSQL no arquivo application.properties.
+### 🎮 Controle de versão:
 * ⤷ Git e GitHub
+
+# 📦 Como Executar o Projeto
+
+```
+### 🖥️ Frontend - `imports-4ever`
+
+cd imports-4ever
+npm install
+npx expo start
+
+### 🔧 Backend - imports-4ever-api
+
+cd imports-4ever-api
+./mvnw spring-boot:run
+
+⚠️ Importante: Configure a conexão com o banco de dados PostgreSQL no arquivo application.properties.
+
+
