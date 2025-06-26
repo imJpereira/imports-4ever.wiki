@@ -53,6 +53,8 @@ Plataforma mobile Android e iOS
 
 # 🔙 Backend - imports-4ever-api
 
+[Link para o repositório imports-4ever-api](https://github.com/imJpereira/imports-4ever-api)
+
 Microsserviços REST para escalabilidade
 
 ### 🌐 Tecnologias:
